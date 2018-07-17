@@ -1,6 +1,6 @@
 Welcome to the Greencycle Marketplace and Resource Management Platform wiki!
 
-The GREENCYCLE project aims to introduce the circular economy system (linear replacement) as a holistic approach to support the implementation of low carbon strategies and allow a 2-4% reduction of greenhouse emissions in partner cities . The implementation of circular economy processes saves energy, water, recover critical raw materials, simplify transport, increase environmental innovation, create jobs, in line with priority 2 of the SPAZIO ALPINO program.
+The GREENCYCLE project aims to introduce the circular economy system (linear replacement) as a holistic approach to support the implementation of low carbon strategies and allow a 2-4% reduction of greenhouse emissions in partner cities . The implementation of circular economy processes saves energy, water, recover critical raw materials, simplify transport, increase environmental innovation, create jobs, in line with priority 2 of the ALPINE SPACE program.
 Cities (which are the largest producers of emissions and the largest consumers of energy and materials) involved in the project will play a pioneering role by developing strategies for implementing the circular economy through the involvement of stakeholders of the various target groups (utilities, SMEs, citizens, research bodies) will be actively involved in the process.
 
 A support toolbox will be developed by the project as an ICT tool that will allow the planning, management and monitoring of circular economy processes and will be made public.
